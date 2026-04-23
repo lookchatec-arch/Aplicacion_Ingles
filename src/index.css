@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --font-h1: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-h2: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-h3: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #4169e1;
+  --color-primary-dark: #1a3fa3;
+  --color-energy-orange: #ff8c00;
+  --color-orange-dark: #c75200;
+  --color-emerald-success: #50c878;
+  --color-green-dark: #15803d;
+  --color-teal-secondary: #008080;
+  --color-soft-cream: #f5f5f0;
+  --color-charcoal: #1a1a1a;
+  --color-slate-border: #e2e8f0;
+}
+
+@layer base {
+  body {
+    @apply bg-soft-cream text-charcoal font-body antialiased;
+  }
+}
+
+.bento-card {
+  @apply bg-white rounded-[2rem] shadow-sm border-2 border-slate-border overflow-hidden;
+}
+
+.tactile-button-primary {
+  @apply relative bg-primary text-white border-b-8 border-primary-dark active:border-b-0 active:translate-y-1 transition-all;
+}
+
+.tactile-button-orange {
+  @apply relative bg-energy-orange text-white border-b-8 border-orange-dark active:border-b-0 active:translate-y-1 transition-all;
+}
+
+.tactile-button-green {
+  @apply relative bg-emerald-success text-white border-b-8 border-green-dark active:border-b-0 active:translate-y-1 transition-all;
+}
+
+.node-completed {
+  @apply w-24 h-24 bg-emerald-success rounded-full border-b-8 border-green-dark flex items-center justify-center shadow-lg cursor-pointer transform hover:scale-105 transition-transform;
+}
+
+.node-current {
+  @apply w-24 h-24 bg-energy-orange rounded-full border-b-8 border-orange-dark flex items-center justify-center shadow-lg cursor-pointer transform hover:scale-110 transition-transform;
+}
+
+.node-locked {
+  @apply w-24 h-24 bg-slate-200 rounded-full border-b-8 border-slate-400 flex items-center justify-center shadow-lg;
+}
+
+.glossy-shine {
+  background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 50%);
+}
